@@ -1,0 +1,26 @@
+.leaflet-container {
+  min-height: 300px;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+  border-radius: 16px;
+}
+
+.leaflet-popup-content-wrapper {
+  background-color: white;
+  color: #333;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  padding: 0;
+}
+
+.leaflet-container {
+  min-height: 400px;
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+  border-radius: 16px;
+  overflow: hidden;
+}
